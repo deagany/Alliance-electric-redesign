@@ -15,9 +15,21 @@ services.forEach(([name,...items],index)=>{
  const card=document.createElement('button');
  card.className='card';
  card.innerHTML='<img src="service'+index+'.webp" alt=""><div>'+name+'<span aria-hidden="true">+</span></div>';
+ if(index===2){
+  const image=card.querySelector('img');
+  image.alt="Honeywell Silent Knight 6820 fire alarm control panel";
+  image.classList.add('panel-photo');
+ }
  card.onclick=()=>{
  form.hidden=true;detail.hidden=false;
  detail.innerHTML='<h2>'+name+'</h2><ul>'+items.map(i=>'<li>'+i+'</li>').join('')+'</ul><button class="btn">Request Service</button>';
+ if(index===2){
+  const picture=document.createElement('img');
+  picture.src='silent-knight-6820.webp';
+  picture.alt='Silent Knight 6820 fire alarm panel in its red enclosure';
+  picture.className='panel-full';
+  detail.querySelector('h2').after(picture);
+ }
  detail.querySelector('button').onclick=()=>request(form.elements.service.options[index+2].value);
  dialog.showModal();
  };
