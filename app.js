@@ -36,3 +36,23 @@ document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
 function active(){nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#home')))}
 window.onhashchange=active;active();
+
+const belt=$('.belt'), motion=$('#motion');
+const duplicate=belt.firstElementChild.cloneNode(true);
+duplicate.setAttribute('aria-hidden','true');
+belt.append(duplicate);
+motion.onclick=()=>{
+ const paused=$('.rail').classList.toggle('paused');
+ motion.textContent=paused?'Resume logos':'Pause logos';
+ motion.setAttribute('aria-pressed',String(paused));
+};
+document.querySelectorAll('.hotels article').forEach(article=>{
+ const scene=article.querySelector('.scene');
+ const options=article.querySelectorAll('button');
+ options.forEach(option=>option.onclick=()=>{
+  const photo=option.querySelector('img');
+  scene.src=photo.src;
+  scene.alt=article.querySelector('h3').textContent+' — '+photo.alt;
+  options.forEach(item=>item.setAttribute('aria-pressed',String(item===option)));
+ });
+});
