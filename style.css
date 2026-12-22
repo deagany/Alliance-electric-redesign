@@ -101,6 +101,3 @@ body:has(dialog[open]){overflow:hidden}
 .caption{color:#475464;flex-wrap:wrap;gap:8px}
 @media(max-width:740px){.hotels{grid-template-columns:1fr;gap:40px}.groups{grid-template-columns:1fr 1fr;gap:10px}.brandline .label{letter-spacing:1px}.brandline .label:before{width:18px}#motion{flex-shrink:0}.belt>div{width:880px}.belt img{width:115px;height:58px}.belt img:nth-child(5){height:52px}.related{margin-bottom:40px}}
 @media(prefers-reduced-motion:reduce){.rail{mask-image:none}.belt,.belt>div{width:100%;animation:none}.belt>div{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 10px;justify-items:center}.belt img{max-width:100%;min-width:0}.belt>div[aria-hidden],#motion{display:none}}
-.card:has(.panel-photo){position:relative}
-.card img.panel-photo{object-position:50% 12%;clip-path:inset(0);filter:contrast(1.02)}
-.panel-full{display:block;width:100%;height:clamp(140px,26vh,240px);object-fit:contain}
