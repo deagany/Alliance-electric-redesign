@@ -133,3 +133,5 @@ header{position:relative}
 footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* two service cards while Residential is hidden */
+@media(min-width:741px){#cards{grid-template-columns:repeat(2,1fr)}}

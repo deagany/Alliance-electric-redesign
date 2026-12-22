@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://deagany.github.io/alliance-electric-redesign/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Alliance Electric", "foundingDate": "1982", "telephone": "+1-916-481-6000", "email": "allianceelectric@aol.com", "url": "https://deagany.github.io/alliance-electric-redesign/", "image": "https://deagany.github.io/alliance-electric-redesign/og.jpg", "address": {"@type": "PostalAddress", "postOfficeBoxNumber": "255524", "addressLocality": "Sacramento", "addressRegion": "CA", "postalCode": "95865", "addressCountry": "US"}, "areaServed": ["Sacramento", "California"], "paymentAccepted": "Visa, Mastercard, American Express", "contactPoint": {"@type": "ContactPoint", "contactType": "emergency", "telephone": "+1-916-417-4727"}}</script>
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css?v=3"></head>
 <body id="home">
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
 <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v3q0 3-4 2A19 19 0 0 1 3 7Q2 3 5 3Z"/></symbol>
@@ -45,7 +45,9 @@
 <section id="services" class="block"><div class="wrap">
 <div class="label">What we do</div><h2>Our services<span>.</span></h2>
 <div class="grid" id="cards">
+<!-- Residential hidden. To restore, remove this comment wrapper, add the form option "Residential electrical", and delete the #cards rule in style.css
 <article class="card"><img src="service0.webp" alt="Craftsman home lit at dusk" width="1200" height="800" loading="lazy"><div><h3>Residential</h3><ul><li>Panel upgrades and whole-home rewiring</li><li>Outlets, GFCI circuits and surge protection</li><li>Ceiling fans, landscape lighting and wireless controls</li><li>Dedicated circuits for dryers, hot tubs and spas</li><li>Standby generators and home automation</li><li>Troubleshooting, inspections and code corrections</li></ul><button class="btn" data-request="Residential electrical" aria-label="Request Residential service">Request Service</button></div></article>
+-->
 <article class="card"><img src="service1.webp" alt="Glass office building at night" width="1200" height="800" loading="lazy"><div><h3>Commercial</h3><ul><li>Three-phase wiring and transformer connections</li><li>Panels, subpanels and equipment circuits</li><li>Office, retail and parking lot lighting</li><li>Lighting retrofits and preventive maintenance</li><li>Data cabling, fiber optics and phone lines</li><li>Inspections, repairs and code corrections</li></ul><button class="btn" data-request="Commercial electrical" aria-label="Request Commercial service">Request Service</button></div></article>
 <article class="card"><img src="service2.webp" alt="Red fire alarm pull station on an office hallway wall" width="1200" height="800" loading="lazy"><div><h3>Fire &amp; Life Safety</h3><ul><li>Commercial fire alarm systems</li><li>Residential smoke and carbon monoxide detectors</li><li>Security and alarm systems</li><li>Perimeter security and lighting</li><li>Surveillance systems</li></ul><button class="btn" data-request="Fire &amp; life safety" aria-label="Request Fire &amp; Life Safety service">Request Service</button></div></article>
 </div></div></section>
@@ -76,7 +78,7 @@
 <a class="btn" id="gmail" target="_blank" rel="noopener">Open in Gmail</a><button class="btn plain" id="copy">Copy Request</button><a class="btn plain" href="tel:+19164816000">Call (916) 481-6000</a>
 <p class="note" id="copied" role="status"></p><button class="back" id="back">Edit my request</button></div>
 <form><h2 id="title">Request service<span>.</span></h2>
-<label>Service<select name="service"><option>General electrical service</option><option>Installation quote</option><option>Residential electrical</option><option>Commercial electrical</option><option>Fire &amp; life safety</option></select></label>
+<label>Service<select name="service"><option>General electrical service</option><option>Installation quote</option><option>Commercial electrical</option><option>Fire &amp; life safety</option></select></label>
 <label>Your name<input name="customer" autocomplete="name" required></label>
 <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
 <label>Project details<textarea name="description" placeholder="What do you need help with, and in which city?" required></textarea></label>
